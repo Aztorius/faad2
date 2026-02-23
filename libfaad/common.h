@@ -126,7 +126,7 @@ extern "C" {
 //#define DISABLE_SBR
 
 // Define SBR_LOW_POWER if you want only low power SBR decoding without PS.
-//#define SBR_LOW_POWER
+#define SBR_LOW_POWER
 
 #ifndef DISABLE_SBR
 # define SBR_DEC
